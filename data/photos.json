@@ -598,5 +598,55 @@
   "author": "Halley Pacheco de Oliveira",
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "el-castillo": {
+  "from": "chichen-itza-guide/1",
+  "alt": "El Castillo, the stepped pyramid of Kukulcán at Chichén Itzá",
+  "caption": "El Castillo, the Temple of Kukulcán",
+  "title": "File:Chichen Itza 3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg",
+  "author": "Daniel Schwen",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chichen-ball-court": {
+  "from": "chichen-itza-guide/4",
+  "alt": "The long stone walls of the ball court at Chichén Itzá",
+  "caption": "The walls of the ball court, where the ancient game was played",
+  "title": "File:Ball Court Wall - Chichen Itza 2024.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ball_Court_Wall_-_Chichen_Itza_2024.jpg",
+  "author": "edenpictures",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "temple-of-warriors": {
+  "from": "chichen-itza-guide/6",
+  "alt": "Carved columns in front of the Temple of the Warriors",
+  "caption": "The Temple of the Warriors and its rows of columns",
+  "title": "File:Temple of the Warriors - Chichen Itza 2024.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_the_Warriors_-_Chichen_Itza_2024.jpg",
+  "author": "edenpictures",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "sacred-cenote": {
+  "from": "chichen-itza-guide/8",
+  "alt": "The green water of the Sacred Cenote surrounded by jungle",
+  "caption": "The Sacred Cenote, where the Maya left their offerings",
+  "title": "File:2014-01-03 Chichén Itzá, Cenote Sagrado 01 anagoria.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:2014-01-03_Chich%C3%A9n_Itz%C3%A1,_Cenote_Sagrado_01_anagoria.JPG",
+  "author": "Anagoria",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "valladolid-arcade": {
+  "from": "chichen-itza-guide/10",
+  "alt": "A yellow colonial arcade with a café in Valladolid at night",
+  "caption": "Evening under the arches in Valladolid",
+  "title": "File:Plaza Scene at Night - Valladolid - Yucatan - Mexico.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Plaza_Scene_at_Night_-_Valladolid_-_Yucatan_-_Mexico.jpg",
+  "author": "Adam Jones",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
  }
 }
