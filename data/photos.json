@@ -648,5 +648,55 @@
   "author": "Adam Jones",
   "license": "CC BY-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "valle-de-la-luna": {
+  "from": "atacama-desert-guide/2",
+  "alt": "Sand dune and salt ridges of the Valley of the Moon at sunset",
+  "caption": "The great dune in the Valley of the Moon at sunset",
+  "title": "File:Duna Mayor, Valle de la Luna, San Pedro de Atacama, Chile, 2016-02-01, DD 173-175 HDR.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Duna_Mayor,_Valle_de_la_Luna,_San_Pedro_de_Atacama,_Chile,_2016-02-01,_DD_173-175_HDR.JPG",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "el-tatio": {
+  "from": "atacama-desert-guide/4",
+  "alt": "Steam rising from the El Tatio geysers in the early morning",
+  "caption": "The El Tatio geysers steaming in the cold dawn air",
+  "title": "File:Géiseres del Tatio, Atacama, Chile, 2016-02-01, DD 51-53 HDR.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:G%C3%A9iseres_del_Tatio,_Atacama,_Chile,_2016-02-01,_DD_51-53_HDR.JPG",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "laguna-cejar": {
+  "from": "atacama-desert-guide/6",
+  "alt": "The turquoise water of Laguna Cejar beyond green desert grass",
+  "caption": "Laguna Cejar, where the water is so salty you float",
+  "title": "File:Laguna Cejar (32175921454).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Laguna_Cejar_(32175921454).jpg",
+  "author": "Renato Tomaz",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "piedras-rojas": {
+  "from": "atacama-desert-guide/8",
+  "alt": "Red rocks beside a pale salt lagoon in the high Atacama",
+  "caption": "Piedras Rojas, the red rocks of the high altiplano",
+  "title": "File:Piedras Rojas, salar de Aguas Calientes, Chile, 2016-02-08, DD 66.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Piedras_Rojas,_salar_de_Aguas_Calientes,_Chile,_2016-02-08,_DD_66.JPG",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "san-pedro-church": {
+  "from": "atacama-desert-guide/10",
+  "alt": "The whitewashed adobe church of San Pedro de Atacama",
+  "caption": "The adobe church of San Pedro, the heart of town",
+  "title": "File:Iglesia de San Pedro de Atacama 2013-09-21 12-03-13.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro_de_Atacama_2013-09-21_12-03-13.jpg",
+  "author": "fflemingl",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
  }
 }
