@@ -698,5 +698,55 @@
   "author": "fflemingl",
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "miraflores-locks": {
+  "from": "panama-canal-guide/2",
+  "alt": "A container ship entering the Miraflores Locks beside the Panamanian flag",
+  "caption": "A container ship slides into the Miraflores Locks",
+  "title": "File:Container Ship Enters Miraflores Locks - Panama Canal (02).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Container_Ship_Enters_Miraflores_Locks_-_Panama_Canal_(02).jpg",
+  "author": "Adam Jones",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "agua-clara-locks": {
+  "from": "panama-canal-guide/3",
+  "alt": "A tanker in the new Agua Clara Locks with tugboats",
+  "caption": "A tanker in the newer Agua Clara Locks on the Atlantic side",
+  "title": "File:Agua Clara Locks 09 2019 0752.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Agua_Clara_Locks_09_2019_0752.jpg",
+  "author": "Mario Roberto Durán Ortiz",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "casco-viejo": {
+  "from": "panama-canal-guide/5",
+  "alt": "The old quarter of Casco Viejo seen across the bay",
+  "caption": "Casco Viejo, Panama City's old quarter, from across the water",
+  "title": "File:Panama Casco Antiguo panorama.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Panama_Casco_Antiguo_panorama.jpg",
+  "author": "Ivo Kruusamägi",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "amador-causeway": {
+  "from": "panama-canal-guide/8",
+  "alt": "Aerial view of the Amador Causeway islands at the canal entrance",
+  "caption": "The Amador Causeway and its islands at the Pacific entrance",
+  "title": "File:Isla Naos e Isla Perico.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Isla_Naos_e_Isla_Perico.jpg",
+  "author": "Ayaita",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "canal-railway": {
+  "from": "panama-canal-guide/10",
+  "alt": "The yellow and red Panama Canal Railway passenger train",
+  "caption": "The Panama Canal Railway passenger train",
+  "title": "File:Panama Canal Railway - Passenger Train.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Panama_Canal_Railway_-_Passenger_Train.JPG",
+  "author": "Nils Öberg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
  }
 }
