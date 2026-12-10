@@ -748,5 +748,55 @@
   "author": "Nils Öberg",
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "mendoza-vineyards-andes": {
+  "from": "mendoza-wine-country-guide/1",
+  "alt": "Rows of grapevines below the snowy Andes in Mendoza",
+  "caption": "Vineyards below the Andes, Mendoza",
+  "title": "File:Vineyard in Mendoza, Argentina.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vineyard_in_Mendoza,_Argentina.jpg",
+  "author": "David",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "uco-valley-winery": {
+  "from": "mendoza-wine-country-guide/4",
+  "alt": "A winery in the Uco Valley with pink mountains behind it",
+  "caption": "A winery in the Uco Valley at the foot of the mountains",
+  "title": "File:Salentein Winery.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Salentein_Winery.JPG",
+  "author": "Bormidayanzon",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "aconcagua-park": {
+  "from": "mendoza-wine-country-guide/5",
+  "alt": "A trail into the mountains of Aconcagua Provincial Park",
+  "caption": "Aconcagua Provincial Park, on the road toward Chile",
+  "title": "File:Aconcagua Provincial Park 04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aconcagua_Provincial_Park_04.jpg",
+  "author": "Bernard Gagnon",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "puente-del-inca": {
+  "from": "mendoza-wine-country-guide/7",
+  "alt": "The mineral-stained natural stone bridge of Puente del Inca",
+  "caption": "Puente del Inca and its old spa building",
+  "title": "File:Puente del Inca 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puente_del_Inca_01.jpg",
+  "author": "Bernard Gagnon",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "plaza-independencia": {
+  "from": "mendoza-wine-country-guide/10",
+  "alt": "Fountains in Plaza Independencia in Mendoza",
+  "caption": "Fountains in Plaza Independencia",
+  "title": "File:Plaza Independencia, la más grande e importante de la Provincia de Mendoza..JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Plaza_Independencia,_la_m%C3%A1s_grande_e_importante_de_la_Provincia_de_Mendoza..JPG",
+  "author": "Itsmemarttin",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
  }
 }
