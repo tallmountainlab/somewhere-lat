@@ -798,5 +798,55 @@
   "author": "Itsmemarttin",
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "teotihuacan-sun-pyramid": {
+  "from": "mexico-city-guide/7",
+  "alt": "The Pyramid of the Sun at Teotihuacan under a blue sky",
+  "caption": "The Pyramid of the Sun at Teotihuacan, an easy day trip from the city",
+  "title": "File:Pyramid of the Sun, Teotihuacan, from path to parking lot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pyramid_of_the_Sun,_Teotihuacan,_from_path_to_parking_lot.jpg",
+  "author": "Daniel Case",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "zocalo-1950s": {
+  "from": "mexico-city-guide/3",
+  "alt": "Black and white photo of the Zócalo and Metropolitan Cathedral in the 1950s",
+  "caption": "The Zócalo and the cathedral in the 1950s",
+  "title": "File:Mexico City Zocalo and Cathedral c 1950s, MAF 007305-001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mexico_City_Zocalo_and_Cathedral_c_1950s,_MAF_007305-001.jpg",
+  "author": "Gobierno CDMX",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "bellas-artes-dome": {
+  "from": "mexico-city-guide/1",
+  "alt": "The ornate golden ceiling inside the Palacio de Bellas Artes",
+  "caption": "Looking up inside the Palacio de Bellas Artes",
+  "title": "File:Palacio de Bellas Artes, México D.F., México, 2013-10-13, DD 40.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_Bellas_Artes,_M%C3%A9xico_D.F.,_M%C3%A9xico,_2013-10-13,_DD_40.jpg",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "templo-mayor": {
+  "from": "mexico-city-guide/5",
+  "alt": "Excavated ruins of the Templo Mayor beside colonial buildings",
+  "caption": "The ruins of Templo Mayor, in the heart of the old city",
+  "title": "File:Templo Mayor, México D.F., México, 2013-10-16, DD 111.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Templo_Mayor,_M%C3%A9xico_D.F.,_M%C3%A9xico,_2013-10-16,_DD_111.JPG",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "templo-mayor-serpent": {
+  "from": "mexico-city-guide/6",
+  "alt": "A carved stone serpent head with red paint at Templo Mayor",
+  "caption": "A painted serpent head at Templo Mayor",
+  "title": "File:Templo Mayor 2015 020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Templo_Mayor_2015_020.jpg",
+  "author": "Mike Peel",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
