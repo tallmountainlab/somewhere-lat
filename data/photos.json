@@ -848,5 +848,55 @@
   "author": "Mike Peel",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "la-boca-caminito": {
+  "from": "buenos-aires-guide/2",
+  "alt": "Brightly painted corrugated houses on Caminito in La Boca",
+  "caption": "The painted houses of Caminito in La Boca",
+  "title": "File:El caminito7 - Buenos Aires - Argentina.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_caminito7_-_Buenos_Aires_-_Argentina.jpg",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "caminito-street": {
+  "from": "buenos-aires-guide/1",
+  "alt": "A colorful corner building on Caminito street in La Boca",
+  "caption": "A corner of Caminito, the old port neighborhood's famous street",
+  "title": "File:El caminito2 - Buenos Aires - Argentina.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_caminito2_-_Buenos_Aires_-_Argentina.jpg",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "recoleta-angel": {
+  "from": "buenos-aires-guide/3",
+  "alt": "A marble angel on top of a tomb in Recoleta Cemetery",
+  "caption": "A marble angel watching over Recoleta Cemetery",
+  "title": "File:EstatuaentechoTumbaFliaAlzaga-jun2017.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:EstatuaentechoTumbaFliaAlzaga-jun2017.jpg",
+  "author": "Ezarate",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "eva-peron-tomb": {
+  "from": "buenos-aires-guide/4",
+  "alt": "The bronze plaque on Eva Perón's family tomb in Recoleta",
+  "caption": "The plaque on Eva Perón's family tomb, Recoleta",
+  "title": "File:Panteón de Eva Perón 5082273.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pante%C3%B3n_de_Eva_Per%C3%B3n_5082273.jpg",
+  "author": "Ermell",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tango-obelisco": {
+  "from": "buenos-aires-guide/5",
+  "alt": "Tango dancers in red on Avenida Corrientes with the Obelisco behind",
+  "caption": "Tango on the street, with the Obelisco behind",
+  "title": "File:Tango Porteño.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tango_Porte%C3%B1o.jpg",
+  "author": "Manticora87",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }

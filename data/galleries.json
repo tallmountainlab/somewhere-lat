@@ -98,5 +98,11 @@
   "bellas-artes-dome",
   "templo-mayor",
   "templo-mayor-serpent"
+ ],
+ "buenos-aires-guide": [
+  "caminito-street",
+  "recoleta-angel",
+  "eva-peron-tomb",
+  "tango-obelisco"
  ]
 }
