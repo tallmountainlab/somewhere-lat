@@ -1,0 +1,76 @@
+{
+ "buenos-aires-guide": [
+  {
+   "title": "File:El caminito2 - Buenos Aires - Argentina.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El_caminito2_-_Buenos_Aires_-_Argentina.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/El_caminito2_-_Buenos_Aires_-_Argentina.jpg/1920px-El_caminito2_-_Buenos_Aires_-_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "description": "El Caminito, Buenos Aires, Argentina",
+   "query": "Caminito La Boca",
+   "quality_image": true,
+   "file": "photos/buenos-aires-guide/1.jpg"
+  },
+  {
+   "title": "File:El caminito7 - Buenos Aires - Argentina.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:El_caminito7_-_Buenos_Aires_-_Argentina.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/El_caminito7_-_Buenos_Aires_-_Argentina.jpg/1920px-El_caminito7_-_Buenos_Aires_-_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "description": "El Caminito, Buenos Aires, Argentina",
+   "query": "Caminito La Boca",
+   "quality_image": true,
+   "file": "photos/buenos-aires-guide/2.jpg"
+  },
+  {
+   "title": "File:EstatuaentechoTumbaFliaAlzaga-jun2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EstatuaentechoTumbaFliaAlzaga-jun2017.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/EstatuaentechoTumbaFliaAlzaga-jun2017.jpg/1920px-EstatuaentechoTumbaFliaAlzaga-jun2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Ezarate",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "description": "Statue on roof of Martin de Alzaga and his familiy's tomb, La Recoleta Cemetery, Buenos Aires, Argentina",
+   "query": "Recoleta Cemetery",
+   "quality_image": true,
+   "file": "photos/buenos-aires-guide/3.jpg"
+  },
+  {
+   "title": "File:Panteón de Eva Perón 5082273.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pante%C3%B3n_de_Eva_Per%C3%B3n_5082273.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Pante%C3%B3n_de_Eva_Per%C3%B3n_5082273.jpg/1920px-Pante%C3%B3n_de_Eva_Per%C3%B3n_5082273.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Ermell",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "description": "Memorial plaque at Panteon of Eva Perón",
+   "query": "Recoleta Cemetery",
+   "quality_image": true,
+   "file": "photos/buenos-aires-guide/4.jpg"
+  },
+  {
+   "title": "File:Tango Porteño.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tango_Porte%C3%B1o.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Tango_Porte%C3%B1o.jpg/1920px-Tango_Porte%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Manticora87",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "description": "The grace and strength of tango, in the mythical Corrientes street of Buenos Aires. The dancers are Sabrina Ramos Carrasco (left) and Horacio Herrera (right), who can be contacted on their Facebook, I",
+   "query": "Obelisco Buenos Aires",
+   "quality_image": true,
+   "file": "photos/buenos-aires-guide/5.jpg"
+  },
+  {
+   "title": "File:Obelisco de Buenos Aires Sùper TC 2000 2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Obelisco_de_Buenos_Aires_S%C3%B9per_TC_2000_2012.jpg",
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Obelisco_de_Buenos_Aires_S%C3%B9per_TC_2000_2012.jpg/1920px-Obelisco_de_Buenos_Aires_S%C3%B9per_TC_2000_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "author": "Banfield",
+   "license": "CC BY-SA 2.5 ar",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.5/ar/deed.en",
+   "description": "El Obelisco de Buenos Aires durante el TC2000 que se disputó en 2012.",
+   "query": "Obelisco Buenos Aires",
+   "quality_image": false,
+   "file": "photos/buenos-aires-guide/6.jpg"
+  }
+ ]
+}
