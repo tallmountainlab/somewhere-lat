@@ -898,5 +898,55 @@
   "author": "Manticora87",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "medellin-metrocable": {
+  "from": "medellin-guide/2",
+  "alt": "A Metrocable gondola gliding over trees in Medellín",
+  "caption": "A Metrocable car over the hillside neighborhoods",
+  "title": "File:Línea K (Medellín Metrocable) 03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:L%C3%ADnea_K_(Medell%C3%ADn_Metrocable)_03.jpg",
+  "author": "Bernard Gagnon",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "comuna-13": {
+  "from": "medellin-guide/3",
+  "alt": "Colorful brick houses climbing the hills of Comuna 13",
+  "caption": "The hillside houses of Comuna 13",
+  "title": "File:Comuna 13, Medellín 05.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Comuna_13,_Medell%C3%ADn_05.jpg",
+  "author": "Bernard Gagnon",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "plaza-botero": {
+  "from": "medellin-guide/5",
+  "alt": "Bronze Botero sculptures in Plaza Botero, Medellín",
+  "caption": "Botero's bronze figures in Plaza Botero",
+  "title": "File:Medellín, Plaza Botero, 2023-07 CN-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Medell%C3%ADn,_Plaza_Botero,_2023-07_CN-01.jpg",
+  "author": "Steffen Schmitz",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "metrocable-line-j": {
+  "from": "medellin-guide/1",
+  "alt": "Metrocable towers above a Medellín neighborhood",
+  "caption": "Metrocable Line J above the city",
+  "title": "File:Línea J (Medellín Metrocable).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:L%C3%ADnea_J_(Medell%C3%ADn_Metrocable).jpg",
+  "author": "Bernard Gagnon",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "guatape-zocalo": {
+  "from": "medellin-guide/7",
+  "alt": "A brightly painted zócalo panel on a house in Guatapé",
+  "caption": "A painted zócalo on a house in Guatapé",
+  "title": "File:Zócalo Guatapé.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Z%C3%B3calo_Guatap%C3%A9.jpg",
+  "author": "Pownerus",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
