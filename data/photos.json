@@ -948,5 +948,55 @@
   "author": "Pownerus",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "lima-miraflores-cliffs": {
+  "from": "lima-guide/1",
+  "alt": "The green cliffs of Miraflores above the Pacific and the coastal road",
+  "caption": "The cliffs of Miraflores above the Pacific",
+  "title": "File:Cliffs at Miraflores, Lima.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cliffs_at_Miraflores,_Lima.jpg",
+  "author": "David Bush",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "lima-plaza-mayor": {
+  "from": "lima-guide/3",
+  "alt": "The yellow Municipal Palace with wooden balconies on Lima's Plaza Mayor",
+  "caption": "The Municipal Palace and its carved balconies on the Plaza Mayor",
+  "title": "File:Palacio municipa Plaza Mayor, Lima Pérou en 2011.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Palacio_municipa_Plaza_Mayor,_Lima_P%C3%A9rou_en_2011.jpg",
+  "author": "Pierre André Leclercq",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "huaca-pucllana": {
+  "from": "lima-guide/5",
+  "alt": "Adobe brick walls of the Huaca Pucllana pyramid in Miraflores",
+  "caption": "Huaca Pucllana, an adobe pyramid in the middle of Miraflores",
+  "title": "File:Huaca Pucllana, Lima, Perú, 2015-07-28, DD 128.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Huaca_Pucllana,_Lima,_Per%C3%BA,_2015-07-28,_DD_128.JPG",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "lima-ceviche": {
+  "from": "lima-guide/9",
+  "alt": "A plate of Peruvian ceviche with corn and sweet potato",
+  "caption": "Ceviche with toasted corn and sweet potato, a Lima lunch",
+  "title": "File:Ceviche de pescado (La Punta, Callao).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ceviche_de_pescado_(La_Punta,_Callao).jpg",
+  "author": "Jorge G. Mori",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "barranco-plaza": {
+  "from": "lima-guide/8",
+  "alt": "The main square of Barranco with palm trees and a red clock tower",
+  "caption": "The main square in Barranco, Lima's bohemian neighborhood",
+  "title": "File:Lima, Peru - Library of Barranco.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lima,_Peru_-_Library_of_Barranco.jpg",
+  "author": "Donairesunovi",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
  }
 }
